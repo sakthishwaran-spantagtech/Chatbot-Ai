@@ -1,0 +1,16 @@
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\ai\AiAssistantService.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\ai\DatabaseContextService.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\config\ChatClientConfig.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\config\CorsConfig.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\controller\AiController.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\controller\EmployeeController.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\dto\ChatRequest.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\dto\ChatResponse.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\dto\DepartmentStats.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\dto\EmployeeRequest.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\dto\EmployeeResponse.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\entity\Employee.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\exception\GlobalExceptionHandler.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\NexaHrApplication.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\repository\EmployeeRepository.java
+C:\Users\cjsak\Downloads\nexahr-v2-upgraded\nexahr-upgraded\backendemplayeupgrade\src\main\java\com\nexahr\service\EmployeeService.java

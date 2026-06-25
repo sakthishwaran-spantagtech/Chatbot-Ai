@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+
+        - id: pdf-ai
+          uri: http://localhost:8080
+          predicates:
+            - Path=/pdf/**
+          filters:
+            - RewritePath=/pdf/(?<segment>.*), /${segment}
+
+        - id: db-ai
+          uri: http://localhost:8085
+          predicates:
+            - Path=/db/**
+          filters:
+            - RewritePath=/db/(?<segment>.*), /${segment}

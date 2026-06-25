@@ -1,0 +1,52 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pdf_qa_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+app:
+  storage:
+    upload-dir: ./uploads
+
+  chunking:
+    chunk-size-words: 400
+    chunk-overlap-words: 60
+
+  search:
+    top-k: 5
+    similarity-threshold: 0.55
+
+  chat:
+    max-history-messages: 10
+
+    # tavily | serper
+    provider: tavily
+
+    tavily-api-key: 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
+
+    internet-search-max-results: 5
+
+ollama:
+  base-url: http://localhost:11434
+  chat-model: llama3.2
+  embedding-model: nomic-embed-text
+
+logging:
+  level:
+    com.pdfqa: DEBUG
